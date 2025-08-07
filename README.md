@@ -1,16 +1,35 @@
-# todohive
+# 📝 TodoHive
 
-A new Flutter project.
+A simple and elegant to-do list app built with Flutter and Hive for lightweight local storage.  
+Supports **dark and light themes**, and includes a convenient **delete-all button** for bulk task removal.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📸 Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+### 🔆 Light Mode
+![Light Mode](assets/ss2.jpeg)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🌙 Dark Mode
+![Dark Mode](assets/ss1.jpeg)
+
+## Slidable delete
+
+![Slidable Delete](assets/ss4.jpeg)
+
+
+
+---
+
+## ✨ Features
+
+- ✅ Add, edit, and delete individual tasks
+- 🗑️ Delete all tasks in a single click
+- 🌗 Light & dark theme support
+- 🕒 Mark tasks as completed
+- 💾 Persistent local storage using [Hive](https://pub.dev/packages/hive)
+- 📱 Fully offline support
+
+...
+
